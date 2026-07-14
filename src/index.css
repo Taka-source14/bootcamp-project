@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+  background: #f8fafc;
+}
+
+/* ===========================
+   FullCalendar Liquid Theme
+=========================== */
+
+.fc {
+  font-family: inherit;
+}
+
+/* Toolbar */
+
+.fc .fc-toolbar-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.fc .fc-button {
+  background: rgba(255, 255, 255, 0.65) !important;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4) !important;
+  color: #334155 !important;
+  border-radius: 14px !important;
+  padding: 8px 14px !important;
+  transition: all 0.25s ease;
+}
+
+.fc .fc-button:hover {
+  background: rgba(255, 255, 255, 0.9) !important;
+  transform: translateY(-1px);
+}
+
+.fc .fc-button-active {
+  background: #2563eb !important;
+  color: white !important;
+}
+
+/* Gün başlıkları */
+
+.fc .fc-col-header-cell {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(8px);
+}
+
+.fc .fc-col-header-cell-cushion {
+  color: #334155;
+  font-weight: 600;
+  padding: 10px 0;
+}
+
+/* Gün kutuları */
+
+.fc-theme-standard td,
+.fc-theme-standard th {
+  border: 1px solid rgba(203, 213, 225, 0.45);
+}
+
+.fc .fc-daygrid-day {
+  background: rgba(255, 255, 255, 0.25);
+  transition: all 0.25s ease;
+}
+
+.fc .fc-daygrid-day:hover {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+/* Bugün */
+
+.fc .fc-day-today {
+  background: rgba(59, 130, 246, 0.12) !important;
+}
+
+/* Gün numarası */
+
+.fc .fc-daygrid-day-number {
+  color: #334155;
+  font-weight: 600;
+  padding: 8px;
+}
+
+/* Etkinlikler */
+
+.fc .fc-event {
+  border: none !important;
+  border-radius: 10px !important;
+  padding: 4px 6px !important;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.fc .fc-event-time {
+  font-weight: 700;
+  margin-right: 6px;
+  flex-shrink: 0;
+}
+.fc-event-title {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fc .fc-event:hover {
+  transform: scale(1.02);
+}
+
+/* Daha Fazla (+2 more) */
+
+.fc .fc-daygrid-more-link {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* Scroll Grid */
+
+.fc .fc-scrollgrid {
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(203, 213, 225, 0.4);
+}
