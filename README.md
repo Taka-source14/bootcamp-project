@@ -82,7 +82,7 @@ Bu sprintte seçilen story’ler; proje fikrinin netleştirilmesi, veri setinin 
 | Veri setinin incelenmesi       | `Project Management (1).csv` dosyası ilk prototip için incelendi.           | Tamamlandı   |
 | İlk prototip notebook’u        | `Prototype.ipynb` üzerinde ilk veri işleme ve modelleme denemeleri yapıldı. | Tamamlandı   |
 | Hafıza yapısı denemesi         | `smartsched_memory.db` ile SQLite tabanlı lokal hafıza yapısı denendi.      | Tamamlandı   |
-| Sprint dokümantasyonu          | Sprint 1 çıktılarının README’ye eklenmesi planlandı.                        | Devam Ediyor |
+| Sprint dokümantasyonu          | Sprint 1 çıktılarının README’ye eklenmesi planlandı.                        | Tamamlandı |
 
 ## Daily Scrum
 
@@ -151,3 +151,120 @@ Sprint 2’de arayüz geliştirme, notebook kodlarının daha düzenli hale geti
 Sprint 1 sürecinde proje fikri netleştirildi, takım rolleri belirlendi ve ilk prototip çalışmaları başlatıldı. Ürün arayüzü henüz geliştirilmediği için bu sprintte odak noktası veri setinin incelenmesi, notebook üzerinde ilk denemelerin yapılması ve proje yapısının belirlenmesi oldu.
 
 Bir sonraki sprintte prototipin daha düzenli hale getirilmesi, arayüz geliştirmelerine başlanması, verilerin doğruluk payının arttırılması, Sistematik planlamada doğruluk oranının arttılıması hedefleniyor.
+
+---
+# Sprint 2
+
+## Sprint Notları
+
+Sprint 2 kapsamında SmartSched projesinin teknik prototipi kullanıcıya gösterilebilir bir arayüz yapısına taşınmaya başlanmıştır.
+
+Bu sprintte amaç, Sprint 1’de notebook üzerinde doğrulanan veri işleme, toplantı tahmini ve hafıza yaklaşımını ürün arayüzüyle desteklemek; kullanıcıların toplantı planlama sürecini daha anlaşılır ve görsel bir şekilde takip edebilmesini sağlamaktır.
+
+Bu sprint sonunda ortaya çıkan dosyalar ürünün tamamlanmış hali değildir. Bu sprintte frontend iskeleti oluşturulmuş, temel sayfalar hazırlanmış ve model karşılaştırma çalışmaları geliştirilmiştir.
+
+## Backlog Düzeni ve Story Seçimleri
+
+Sprint 2 backlog’u, Sprint 1’de oluşturulan teknik prototipin ürün arayüzüne taşınması ve modelleme tarafındaki çalışmaların geliştirilmesi üzerine düzenlenmiştir.
+
+Bu sprintte seçilen story’ler; React tabanlı frontend yapısının oluşturulması, dashboard ekranının hazırlanması, takvim görünümünün eklenmesi, AI destekli toplantı önerisi sayfasının tasarlanması ve notebook tarafında model karşılaştırma çalışmalarının geliştirilmesi üzerine kurulmuştur.
+
+| Görev | Açıklama | Durum |
+| ---   |   ---    | ---   |
+| Frontend proje iskeletinin oluşturulması | React ve Vite tabanlı frontend yapısı oluşturuldu. | Tamamlandı |
+| Yönlendirme yapısının kurulması | Dashboard, Calendar, AI Planner, Login, Register ve User Profile sayfaları için route yapısı hazırlandı. | Tamamlandı |
+| Dashboard ekranının hazırlanması | Toplantı özetleri, istatistik kartları ve öneri bileşenleri için temel dashboard yapısı oluşturuldu. | Tamamlandı |
+| Takvim görünümünün oluşturulması | FullCalendar kullanılarak toplantıların takvim üzerinde gösterilmesi için ilk yapı hazırlandı. | Tamamlandı |
+| Yeni toplantı ekleme modalı | Kullanıcının toplantı adı, tarih, saat ve süre bilgisi girebildiği modal yapı oluşturuldu. | Tamamlandı |
+| AI Planner ekranı | Yapay zekâ destekli toplantı önerisi akışının gösterileceği sayfa tasarlandı. | Tamamlandı |
+| Kullanıcı giriş/kayıt ekranları | Login ve Register sayfaları için temel arayüz yapısı oluşturuldu. | Tamamlandı |
+| Model karşılaştırma çalışmaları | Random Forest modeline ek olarak XGBoost, CatBoost ve LightGBM karşılaştırma bölümü notebook’a eklendi. | Tamamlandı |
+| Sprint 2 dokümantasyonu | Sprint 2 çıktılarının README’ye eklenmesi planlandı. | Devam Ediyor |
+
+## Daily Scrum
+
+Daily Scrum süreci ekip üyelerinin uygunluk durumuna göre çevrim içi/asenkron şekilde yürütülmüştür.
+
+Ekip içinde frontend geliştirme süreci, sayfa paylaşımı, model karşılaştırma çalışmaları, GitHub branch kullanımı ve Sprint 2 dokümantasyonu değerlendirilmiştir.
+
+Daily Scrum sürecinde takip edilen ana başlıklar:
+
+* Frontend klasör yapısının oluşturulması
+* Dashboard, Calendar ve AI Planner sayfalarının geliştirilmesi
+* Login/Register ekranlarının hazırlanması
+* Notebook üzerinde model karşılaştırma çalışmalarının yapılması
+* GitHub üzerinden branch ve pull request sürecinin takip edilmesi
+* Sprint 2 dokümantasyonu ve ekran görüntülerinin hazırlanması
+
+Daily Scrum ekran görüntüleri / toplantı notları:
+
+![Daily Scrum](./Sprint2/daily-scrum-1.png)
+![Daily Scrum](./Sprint2/daily-scrum-2.png)
+
+## SprintBoard ScreenShotları
+
+Sprint 2 görevleri Trello üzerinden takip edilmiştir.
+
+Trello board üzerinde görevler “Backlog”, “Devam Edenler” ve “Tamamlananlar” şeklinde ayrılmıştır.
+
+Trello Sprint Board ekran görüntüleri:
+
+![Sprint 2 Trello Board](./Sprint2/trello.png)
+
+## Ürün Durumu: Ekran Görüntüleri
+
+Sprint 2 sonunda ürünün arayüz tarafı geliştirilmeye başlanmıştır. Bu sprintte React/Vite tabanlı frontend yapısı oluşturulmuş ve temel ekranlar hazırlanmıştır.
+
+Sprint 2 sonunda repoda bulunan temel geliştirme çıktıları:
+
+* `frontend/`: React/Vite tabanlı frontend proje klasörü
+* `frontend/src/pages/Dashboard.jsx`: Dashboard ekranı
+* `frontend/src/pages/Calendar.jsx`: Takvim ekranı
+* `frontend/src/pages/AIPlanner.jsx`: AI destekli toplantı planlama ekranı
+* `frontend/src/pages/Login.jsx`: Giriş ekranı
+* `frontend/src/pages/Register.jsx`: Kayıt ekranı
+* `frontend/src/pages/UserProfile.jsx`: Kullanıcı profil ekranı
+* `frontend/src/components/AddMeetingModal.jsx`: Yeni toplantı ekleme modalı
+* `frontend/src/components/CalendarView.jsx`: FullCalendar tabanlı takvim bileşeni
+* `Prototype.ipynb`: Model karşılaştırma ve prototip çalışmaları
+
+Ürün ekran görüntüleri:
+
+![Login](./Sprint2/login.png)
+
+![Register](./Sprint2/register.png)
+
+![Settings](./Sprint2/settings1.png)
+
+![Dashboard](./Sprint2/dashboard1.png)
+
+![Calendar](./Sprint2/calendar1.png)
+
+![Planner](./Sprint2/planner1.png)
+
+## Sprint Review
+
+Sprint 2 sonunda SmartSched projesinin notebook tabanlı teknik prototipten kullanıcıya gösterilebilir arayüz prototipine geçiş süreci değerlendirilmiştir.
+
+Proje; ekiplerin toplantı planlama sürecini kolaylaştıran, takvim görünümü ve yapay zekâ destekli toplantı önerisi akışı bulunan bir asistan platformu olarak geliştirilmeye devam etmiştir.
+
+Sprint 2’de tamamlanan ana çıktılar:
+
+* React/Vite tabanlı frontend proje yapısı oluşturuldu.
+* Dashboard ekranı hazırlandı.
+* Takvim görünümü için FullCalendar entegrasyonu yapıldı.
+* AI Planner sayfası oluşturuldu.
+* Yeni toplantı ekleme modalı geliştirildi.
+* Login, Register ve User Profile sayfaları hazırlandı.
+* Mock veri yapısı ile arayüz bileşenleri test edildi.
+* Notebook tarafında Random Forest, XGBoost, CatBoost ve LightGBM model karşılaştırmaları eklendi.
+
+Sprint 3’te arayüz ile model çıktılarının daha entegre hale getirilmesi, kullanıcı akışının iyileştirilmesi ve projenin demo sunumuna hazırlanması hedeflenmektedir.
+
+## Sprint Retrospective
+
+Sprint 2 sürecinde ekip, teknik prototipin arayüz tarafına taşınmasına odaklanmıştır. Frontend geliştirme sürecinde sayfa yapıları ve temel bileşenler oluşturulmuş, notebook tarafında ise model karşılaştırma çalışmaları geliştirilmiştir.
+
+Takım içi iletişim ve görev takibi asenkron olarak sürdürülmüş, GitHub branch kullanımı ve pull request süreci ile yapılan geliştirmelerin main branch’e aktarılması sağlanmıştır. Bu sprintte ürün tarafında daha görünür çıktılar elde edilmiş olsa da model çıktıları ile arayüz arasındaki bağlantının sonraki sprintte daha net hale getirilmesi gerektiği görülmüştür.
+
+Bir sonraki sprintte arayüz akışının daha düzenli hale getirilmesi, AI toplantı önerisi ekranının model çıktılarıyla desteklenmesi, kullanıcı deneyiminin iyileştirilmesi, kolaylaştırılması ve final demo için ürünün daha bütünleşik bir yapıya getirilmesi hedeflenmektedir.
