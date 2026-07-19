@@ -198,8 +198,8 @@ Daily Scrum sürecinde takip edilen ana başlıklar:
 
 Daily Scrum ekran görüntüleri / toplantı notları:
 
-![Daily Scrum](./Sprint2/daily-scrum-1.png)
-![Daily Scrum](./Sprint2/daily-scrum-2.png)
+![Daily Scrum](./Sprint2/sprint2.jpeg)
+![Daily Scrum](#)
 
 ## SprintBoard ScreenShotları
 
@@ -209,7 +209,7 @@ Trello board üzerinde görevler “Backlog”, “Devam Edenler” ve “Tamaml
 
 Trello Sprint Board ekran görüntüleri:
 
-![Sprint 2 Trello Board](./Sprint2/trello.png)
+![Sprint 2 Trello Board](./Sprint2/sprint2-trello.png)
 
 ## Ürün Durumu: Ekran Görüntüleri
 
