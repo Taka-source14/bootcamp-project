@@ -1,2 +1,3 @@
 *.db
 catboost_info/
+.env
