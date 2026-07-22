@@ -179,7 +179,7 @@ Bu sprintte seçilen story’ler; React tabanlı frontend yapısının oluşturu
 | AI Planner ekranı | Yapay zekâ destekli toplantı önerisi akışının gösterileceği sayfa tasarlandı. | Tamamlandı |
 | Kullanıcı giriş/kayıt ekranları | Login ve Register sayfaları için temel arayüz yapısı oluşturuldu. | Tamamlandı |
 | Model karşılaştırma çalışmaları | Random Forest modeline ek olarak XGBoost, CatBoost ve LightGBM karşılaştırma bölümü notebook’a eklendi. | Tamamlandı |
-| Sprint 2 dokümantasyonu | Sprint 2 çıktılarının README’ye eklenmesi planlandı. | Devam Ediyor |
+| Sprint 2 dokümantasyonu | Sprint 2 çıktılarının README’ye eklenmesi planlandı. | Tamamlandı |
 
 ## Daily Scrum
 
