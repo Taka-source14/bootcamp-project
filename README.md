@@ -485,5 +485,5 @@ Gerçek kullanıcı takvimleri yerine simüle edilmiş verilerin kullanılması,
 
 Sprint 3 ile birlikte SmartSched projesinin bootcamp kapsamındaki geliştirme süreci tamamlanmıştır. Takım bu süreçte veri analizi, makine öğrenmesi, React tabanlı frontend geliştirme, FastAPI backend geliştirme, LLM entegrasyonu, GitHub üzerinden ortak çalışma ve Scrum süreçleri konusunda deneyim kazanmıştır.
 
-Projenin canlıya alınması durumunda akvim servislerinin bağlanması, güvenli bir kullanıcı doğrulama sisteminin kurulması gibi güvenlik adımları ve Arayüz değişimi ve renk uyumlulaştırma yapılmalıdır.
+Projenin canlıya alınması durumunda Takvim servislerinin bağlanması, güvenli bir kullanıcı doğrulama sisteminin kurulması gibi güvenlik adımları ve Arayüz değişimi ve renk uyumlulaştırma yapılmalıdır.
 
