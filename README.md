@@ -8,8 +8,8 @@ Yapay Zeka ve Teknoloji Akademisi Bootcamp proje reposu.
 <div align="center">
 
 <img
-  src="./assets/smartsched-demo.gif"
-  alt="SmartSched uygulama demosu"
+  src="./Sprint3/lglg.png"
+  alt="SmartSched Logo"
   width="100%"
 />
 
@@ -27,7 +27,6 @@ kişisel tercihlerini analiz ederek en uygun toplantı zamanlarını önerir.
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?logo=fastapi&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Enabled-8A2BE2)
-![Sprint](https://img.shields.io/badge/Sprint-3-FF6B6B)
 
 </div>
 
