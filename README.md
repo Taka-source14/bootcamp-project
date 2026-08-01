@@ -354,7 +354,7 @@ Bu sprintte seçilen story’ler; FastAPI backend yapısının oluşturulması, 
 | Frontend sayfalarının geliştirilmesi | Dashboard, Calendar, AI Planner, Login, Register ve User Profile sayfaları düzenlendi. | Tamamlandı |
 | Kullanıcı giriş ve kayıt işlemleri | Kullanıcı kayıt, giriş, çıkış ve oturum yönetimi için lokal prototip yapı oluşturuldu. | Tamamlandı |
 | AI Planner katılımcı yönetimi | Kullanıcıların ekip üyesi ekleyebilmesi, silebilmesi ve toplantı katılımcılarını seçebilmesi sağlandı. | Tamamlandı |
-| Frontend-backend entegrasyonu | AI Planner formunun backend öneri servisine bağlanması için gerekli yapı üzerinde çalışıldı. | Kısmen Tamamlandı |
+| Frontend-backend entegrasyonu | AI Planner formunun backend öneri servisine bağlanması için gerekli yapı üzerinde çalışıldı. | Tamamlandı |
 | Test ve hata kontrolleri | API doğrulama, boş sonuç, LLM hatası ve servis hataları için temel kontroller eklendi. | Tamamlandı |
 | Final dokümantasyonu | Sprint 3 çıktılarının README içerisinde dokümante edilmesi planlandı. | Tamamlandı |
 
