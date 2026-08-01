@@ -15,8 +15,6 @@ Yapay Zeka ve Teknoloji Akademisi Bootcamp proje reposu.
 
 <br>
 
-# 📅 SmartSched
-
 ### Yapay zekâ destekli akıllı toplantı planlama sistemi
 
 Katılımcıların uygunluklarını, geçmiş toplantı alışkanlıklarını ve
