@@ -268,3 +268,33 @@ Sprint 2 sürecinde ekip, teknik prototipin arayüz tarafına taşınmasına oda
 Takım içi iletişim ve görev takibi asenkron olarak sürdürülmüş, GitHub branch kullanımı ve pull request süreci ile yapılan geliştirmelerin main branch’e aktarılması sağlanmıştır. Bu sprintte ürün tarafında daha görünür çıktılar elde edilmiş olsa da model çıktıları ile arayüz arasındaki bağlantının sonraki sprintte daha net hale getirilmesi gerektiği görülmüştür.
 
 Bir sonraki sprintte arayüz akışının daha düzenli hale getirilmesi, AI toplantı önerisi ekranının model çıktılarıyla desteklenmesi, kullanıcı deneyiminin iyileştirilmesi, kolaylaştırılması ve final demo için ürünün daha bütünleşik bir yapıya getirilmesi hedeflenmektedir.
+
+---
+
+# Sprint 3
+
+
+## Sprint Notları
+
+
+## Backlog Düzeni ve Story Seçimleri
+
+
+## Daily Scrum
+
+
+## SprintBoard ScreenShotları
+
+
+## Ürün Durumu: Ekran Görüntüleri
+
+
+## Sprint Review
+*
+*
+*
+*
+*
+
+
+## Sprint Retrospective
